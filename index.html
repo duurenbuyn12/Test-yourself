@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="mn"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1c1b19"><title>Сорил • Шалгалтын танхим</title>
+<style>:root{color-scheme:dark;--bg:#191a18;--panel:#232420;--line:#393b34;--fg:#f3eee2;--muted:#b6b5a8;--gold:#f5b985;--sage:#a5c4a1;--bad:#ffac9a;--round:16px}*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:1rem/1.55 "Inter","Segoe UI",Arial,sans-serif;margin:0;min-height:100vh}[hidden]{display:none!important}.bar{border-bottom:1px solid var(--line);background:#1d1e1b}.barin,main{max-width:1040px;margin:auto;padding-inline:clamp(16px,4vw,40px)}.barin,.row,.sectitle,.intro,.meta,.local,.brand,#start{display:flex;align-items:center}.barin{height:70px;justify-content:space-between}.brand{color:var(--fg);font-size:1.5rem;line-height:1;letter-spacing:-.05em;font-weight:750;text-decoration:none;gap:11px}.brandmark{border-radius:8px;background:var(--gold);width:35px;height:35px;position:relative}.brandmark i{position:absolute;border-radius:2px;width:17px;height:5px;background:#3f2a1b;left:9px;top:10px;transform:skewY(-15deg)}.brandmark i:nth-child(2){top:15px}.brandmark i:nth-child(3){top:20px}.local{font-size:.88rem;color:var(--muted);gap:8px}.local i,.kicker i{width:7px;height:7px;border-radius:50%;background:var(--sage)}main{padding-bottom:35px}.intro,.sectitle,.spread{justify-content:space-between;gap:12px}.intro{margin:38px 0 24px}.intro p{margin:7px 0 0;color:var(--muted)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2rem,4.6vw,3.05rem);line-height:1.1;letter-spacing:-.055em;margin:0}h2{font-size:1.27rem;letter-spacing:-.025em;margin-bottom:.7rem}h3{font-size:1.08rem}button,input,select{font:inherit;color:var(--fg)}button,select,input[type=number]{background:#2f302a;border:1px solid #525347;border-radius:8px;padding:.55rem .85rem}button{cursor:pointer;min-height:43px;font-weight:580}button:hover:enabled,select:hover{border-color:#c09e7f}button:disabled{opacity:.4;cursor:not-allowed}button.primary{background:var(--gold);color:#2d2016;border-color:var(--gold);display:inline-flex;gap:9px;align-items:center;justify-content:center}.primary:hover:enabled{background:#ffcc9f}button.outline{background:transparent;display:flex;align-items:center;gap:7px;white-space:nowrap}.outline span{font-size:1.3rem;line-height:1}.hero{isolation:isolate;position:relative;overflow:hidden;min-height:248px;border:1px solid #68503c;border-radius:var(--round);background:radial-gradient(ellipse at 80% 95%,#69442b 0,transparent 49%),linear-gradient(105deg,#302922 5%,#423326 80%);display:flex;align-items:center}.hero-info{padding:clamp(22px,4vw,38px);width:68%;z-index:1}.kicker{display:flex;align-items:center;gap:8px;color:#e4ba94;font-size:.75rem;letter-spacing:.14em;font-weight:700}.kicker i{background:#edab70}.hero h2{font-size:clamp(1.8rem,3.6vw,2.85rem);line-height:1.12;margin:15px 0 8px;font-weight:650;overflow-wrap:anywhere}.meta,.timer-field,#courseChooser{color:#d9cbbd;font-size:.9rem}.meta{gap:9px;flex-wrap:wrap}.meta span+span:before{content:'·';margin-right:9px}#start{gap:18px;flex-wrap:wrap;margin-top:22px}.timer-field{display:flex;align-items:center;gap:5px}.timer-field input{width:3.55rem;padding:.25rem .2rem;background:#302821;border-color:#655340;text-align:center}#courseChooser{margin-top:12px}#courseChooser select{max-width:100%}.art{position:absolute;inset:0 0 0 auto;width:38%;overflow:hidden;z-index:-1;pointer-events:none}.halo{position:absolute;inset:0;opacity:.36;background-image:radial-gradient(#ba916a .9px,transparent 1px);background-size:10px 10px;mask-image:linear-gradient(100deg,transparent,#000 60%)}.sheet{position:absolute;right:21%;top:15%;width:clamp(92px,12vw,151px);aspect-ratio:.82;border:1px solid #d78e58;border-radius:9px;box-shadow:2px 8px 16px #20150e60;transform-origin:50% 85%}.s3{background:repeating-linear-gradient(0deg,#7e5037 0 3px,#a26a45 4px 5px);transform:translate(-33%,-2%) rotate(-24deg)}.s2{background:linear-gradient(100deg,#ba8058,#8d563a);transform:translate(-14%,2%) rotate(-10deg)}.s1{background:linear-gradient(135deg,#ffcf99,#e2a16d);transform:rotate(13deg);padding:11%;padding:14px;color:#68452d;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}.paper-top{display:flex;gap:3px}.paper-top i{width:5px;height:5px;background:#77533a;border-radius:50%}.rings{margin:auto;width:84%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(ellipse at 72% 68%,transparent 0 3.8px,#744a30 4.3px 5.4px,transparent 6px 7px);border:1px solid #805637}.paper-lines{height:8px;width:45%;border-top:2px solid #8e6040;border-bottom:1px solid #8e6040}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.metrics>div,.panel,.stats>div{border:1px solid var(--line);background:var(--panel);border-radius:var(--round)}.metrics>div{display:flex;gap:12px;align-items:center;padding:16px}.metric-icon{width:42px;height:42px;display:grid;place-items:center;color:#efb482;background:#3e3024;border-radius:12px;font-size:1.45rem}.metric-icon.sage{color:var(--sage);background:#2d392b}.metric-icon.lilac{color:#c3b1d5;background:#35303a}.metrics>div>span:last-child{font-size:.83rem;color:var(--muted)}.metrics strong,.stats strong{display:block;color:var(--fg);font-size:1.36rem;line-height:1.35}.metrics small{font-size:.85rem;color:var(--muted);font-weight:500}.panel{padding:clamp(16px,3vw,25px);margin:16px 0}.sectitle{margin-bottom:14px}.sectitle h2{margin:0}.sectitle small,.muted,footer,details>p{color:var(--muted)}.lectures{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.lecture{padding:11px 0;border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;font-size:.92rem}.lecture b{font-weight:550}.lecture small{white-space:nowrap;color:var(--muted);margin-left:auto}.lecture .book{color:#bc9f78;font-size:1.1rem}.row{gap:10px;flex-wrap:wrap}.notice:not(:empty){padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;white-space:pre-line}.notice:empty{display:none}.good{color:var(--sage)!important}.error,.bad{color:var(--bad)!important}a{color:var(--gold)}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}footer{font-size:.84rem;margin:23px 0}pre{font: .9rem/1.6 ui-monospace,monospace;background:#171816;padding:15px;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere}summary{font-weight:620;cursor:pointer}details[open]>summary{margin-bottom:13px}.time{color:var(--gold);font-variant-numeric:tabular-nums;font-weight:700;font-size:1.18rem}progress{width:100%;accent-color:var(--gold)}fieldset{border:0;padding:0;margin:1.2rem 0;min-width:0}legend{font-size:1.28rem;font-weight:650;white-space:pre-wrap;overflow-wrap:anywhere}label.choice{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:10px 13px;margin:8px 0;cursor:pointer;white-space:pre-wrap;overflow-wrap:anywhere}label.choice:has(input:checked){background:#413429;border-color:var(--gold)}input[type=radio]{accent-color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:5px;margin:16px 0}.grid button{padding:3px}.grid .answered{background:#3b4937;color:#d9ecd0}.grid [aria-current]{outline:2px solid var(--gold);outline-offset:-2px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:1rem 0}.stats>div{padding:10px;background:#292a24}.stats span{font-size:.85rem;color:var(--muted)}.review,.attempt{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.review p{margin:5px 0}.attempt{display:flex;align-items:center;justify-content:space-between;gap:10px}.attempt span{color:var(--muted);font-size:.9rem}.attempt button{min-height:36px}.empty{color:var(--muted);font-size:.95rem;margin:0}dialog{color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:var(--round);padding:24px;max-width:calc(100% - 32px)}dialog::backdrop{background:#0009}
+@media(max-width:650px){.intro{margin:24px 0 17px;align-items:flex-start}.intro p{font-size:.91rem}.outline{padding:.45rem .6rem}.hero-info{width:75%;padding:21px 17px}.hero{min-height:220px}.art{width:30%}.sheet{right:2%;top:17%;width:87px}.metrics{gap:6px}.metrics>div{padding:10px 8px;gap:6px;align-items:flex-start;flex-direction:column}.metric-icon{width:28px;height:28px;border-radius:7px;font-size:1rem}.metrics strong{font-size:1.22rem}.lectures{grid-template-columns:1fr}.barin{height:55px}.stats{grid-template-columns:1fr 1fr}.sectitle{flex-wrap:wrap}.attempt{flex-wrap:wrap}}
+@media(max-width:420px){.intro{flex-wrap:wrap}.hero-info{width:81%}.art{width:25%;opacity:.83}.sheet{right:-20%}.timer-field{font-size:.82rem}#start{gap:9px}.meta{font-size:.84rem}.stats strong{font-size:1.12rem}}
+</style></head>
+<body>
+<header class="bar"><div class="barin"><a class="brand" href="#" id="brand"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span>Сорил</a><div class="local"><i></i> Хувийн орчин</div></div></header>
+<main>
+<div id="intro" class="intro"><div><h1>Шалгалтын танхим</h1><p>Хичээлээ сонгоод, өөрийгөө сориорой.</p></div><button class="outline" id="upload"><span aria-hidden="true">＋</span> Тест оруулах</button></div>
+<input id="file" type="file" multiple accept=".md,.txt,text/markdown,text/plain" hidden>
+<p id="storageWarning" class="notice error" hidden></p><p id="message" class="notice" role="status"></p>
+<section id="home">
+<article class="hero"><div class="hero-info"><span class="kicker"><i></i>СОНГОСОН ХИЧЭЭЛ</span><h2 id="courseName"></h2><div id="meta" class="meta"></div><div id="courseChooser" hidden><label for="courses">Хичээл солих</label> <select id="courses"></select></div>
+<form id="start"><button id="startButton" class="primary"><span aria-hidden="true">▷</span> Шалгалт эхлэх</button><label class="timer-field" for="minutes">Хугацаа <input id="minutes" type="number" min="1" max="180" value="40" required> мин</label></form></div>
+<div class="art" aria-hidden="true"><div class="halo"></div><div class="sheet s3"></div><div class="sheet s2"></div><div class="sheet s1"><div class="paper-top"><i></i><i></i></div><div class="rings"></div><div class="paper-lines"></div></div></div></article>
+<div class="metrics"><div><span class="metric-icon">◎</span><span>Шалгалтын урт<strong>40 <small>асуулт</small></strong></span></div><div><span class="metric-icon sage">↻</span><span>Миний оролдлого<strong id="numAttempts">0</strong></span></div><div><span class="metric-icon lilac">☆</span><span>Хувийн дээд оноо<strong id="highScore">—</strong></span></div></div>
+<div class="panel"><div class="sectitle"><h2>Хичээлийн агуулга</h2><small id="bankCount"></small></div><div id="bankInfo"></div></div>
+</section>
+<section id="exam" class="panel" hidden><div class="row spread"><h2 id="examTitle"></h2><span id="timer" class="time" aria-label="Үлдсэн хугацаа"></span></div><p id="progressLabel"></p><progress id="progress" max="40" value="0" aria-label="Хариулсан асуултын тоо"></progress><div id="question"></div><div class="row spread"><button id="prev">Өмнөх</button><button id="clear">Сонголт арилгах</button><button id="next">Дараах</button></div><nav id="nav" class="grid" aria-label="Асуултууд"></nav><button id="finish" class="primary">Шалгалт дуусгах</button></section>
+<section id="results" class="panel" hidden><div class="row spread"><h2 id="resultTitle"></h2><button id="again">Танхим руу буцах</button></div><div id="scores" class="stats"></div><div id="topics"></div><label for="filter">Хариултууд</label> <select id="filter"><option value="miss">Буруу + хариулаагүй</option><option value="all">Бүгд</option><option value="correct">Зөв</option><option value="wrong">Буруу</option><option value="blank">Хариулаагүй</option></select><div id="review"></div></section>
+<section id="history" class="panel" hidden><div class="sectitle"><h2>Миний оролдлогууд</h2><select id="sort" aria-label="Оролдлогуудыг эрэмбэлэх"><option value="best">Оноогоор</option><option value="recent">Огноогоор</option></select></div><div id="attempts"></div></section>
+<details id="format" class="panel"><summary>Тестийн файл бэлдэх заавар</summary><p>Хичээл, лекц, сэдвээ доорх загвараар бичээд UTF-8 кодчилолтой .md файл болгож хадгална. Нэг хичээлийн лекцүүдийг нэг дор эсвэл тус тусад нь нэмж болно. Ижил нэртэй лекцийг дахин оруулахад тухайн лекцийн асуултууд шинэчлэгдэнэ.</p><pre id="example"></pre><div class="row"><button id="sample">Жишээ .md татах</button></div></details>
+<footer>Асуултын сан болон оролдлогууд энэ хөтөч дээр хадгалагдана.</footer></main>
+<dialog id="confirmFinish"><form method="dialog"><h2>Шалгалтаа дуусгах уу?</h2><p id="confirmText"></p><div class="row"><button value="cancel">Үргэлжлүүлэх</button><button class="primary" value="finish">Дуусгах</button></div></form></dialog>
+<script>
+'use strict';
+const COUNT=40, $=id=>document.getElementById(id);
+function parseBank(source) {
+  let name='',lecture='',topic='',q=null;
+  const questions=[], seen=new Set(), errors=[];
+  const add=()=>{
+    if(!q)return;
+    const keys=Object.keys(q.options), fingerprint=q.prompt.toLowerCase().replace(/\s+/g,' ').trim();
+    const issues=[];
+    if(!q.lecture||!q.topic)issues.push('лекц эсвэл сэдэв дутуу');
+    if(!q.prompt)issues.push('асуултын текст дутуу');
+    if(keys.length<2)issues.push('хоёроос цөөн сонголттой');
+    if(!q.answer||!Object.hasOwn(q.options,q.answer))issues.push('«Зөв:» мөрийн үсэг сонголттой таарахгүй');
+    if(!q.explanation)issues.push('«Тайлбар:» мөр дутуу');
+    if(seen.has(fingerprint))issues.push('ижил асуулт давхардсан');
+    if(issues.length)errors.push('Мөр '+q.line+': '+issues.join(', '));
+    else {seen.add(fingerprint);questions.push({...q,id:questions.length+1});}
+    q=null;
+  };
+  source.replace(/^\uFEFF/,'').split(/\r?\n/).forEach((raw,i)=>{
+    const s=raw.trim(); let m;
+    if(!s||s==='---'||s==='\x60\x60\x60'||s==='\x60\x60\x60markdown')return;
+    if((m=s.match(/^#\s+Хичээл\s*:\s*(.+)$/i))){add();if(name)errors.push('Мөр '+(i+1)+': нэг файлд нэг хичээл оруулна.');else name=m[1].trim();return;}
+    if((m=s.match(/^##\s+(Лекц\s*.+)$/i))){add();lecture=m[1];topic='';return;}
+    if((m=s.match(/^###\s+Сэдэв\s*:\s*(.+)$/i))){add();topic=m[1];return;}
+    if((m=s.match(/^\d+[.)]\s+(.+)$/))){add();q={prompt:m[1],lecture,topic,options:{},answer:'',explanation:'',line:i+1};return;}
+    if(q&&(m=s.match(/^([A-H])[.)]\s+(.+)$/i))){const k=m[1].toUpperCase();if(Object.hasOwn(q.options,k))errors.push('Мөр '+(i+1)+': сонголтын '+k+' үсэг давхардсан.');q.options[k]=m[2];return;}
+    if(q&&(m=s.match(/^Зөв\s*:\s*([A-H])[.)]?\s*$/i))){if(q.answer)errors.push('Мөр '+(i+1)+': зөв хариулт давхардсан.');q.answer=m[1].toUpperCase();return;}
+    if(q&&(m=s.match(/^Тайлбар\s*:\s*(.*)$/i))){q.explanation=m[1];q.explaining=true;return;}
+    if(q?.explaining){q.explanation+=(q.explanation?'\n':'')+s;return;}
+    if(q&&Object.keys(q.options).length===0){q.prompt+='\n'+s;return;}
+    errors.push('Мөр '+(i+1)+': форматыг таньсангүй.');
+  });
+  add();
+  if(!name)errors.unshift('Эхний гарчиг «# Хичээл: Хичээлийн нэр» хэлбэртэй байх ёстой.');
+  if(!questions.length&&!errors.length)errors.push('Файлаас асуулт олдсонгүй.');
+  if(errors.length)throw new Error(errors.slice(0,8).join('\n')+(errors.length>8?'\nНийт '+errors.length+' алдаа.':''));
+  return {name,questions};
+}
+function shuffle(values,random=Math.random){const a=[...values];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function draw(bank,random=Math.random){if(bank.questions.length<COUNT)throw new Error('40 асуулт шаардлагатай.');return shuffle(bank.questions,random).slice(0,COUNT).map(q=>({...q,keys:shuffle(Object.keys(q.options),random)}));}
+function grade(questions,answers){const counts={correct:0,wrong:0,blank:0};const rows=questions.map((q,i)=>{const picked=answers[i]??null,status=picked===null?'blank':picked===q.answer?'correct':'wrong';counts[status]++;return {q,picked,status};});return {counts,rows};}
+const records={banks:[],history:[],active:null,selected:null};
+let data=records, db=null, handle=null, last=null, finishing=false;
+const channel=typeof BroadcastChannel==='function'?new BroadcastChannel('soril-updates-v2'):null;
+function warn(){const node=$('storageWarning');node.hidden=false;node.textContent='Энэ хөтөч өгөгдөл хадгалж чадсангүй. Одоогийн шалгалт ажиллана. Хуудсыг хаавал хадгалаагүй өөрчлөлт алдагдаж болно.';}
+const normalize=s=>s.trim().normalize('NFC').toLowerCase().replace(/\s+/g,' ');
+const copy=o=>JSON.parse(JSON.stringify(o));
+function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open('soril-study',1);req.onupgradeneeded=()=>{for(const n of ['banks','history','state'])req.result.createObjectStore(n);};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}
+function read(store,key){return new Promise((resolve,reject)=>{const os=db.transaction(store).objectStore(store);const req=key===undefined?os.getAll():os.get(key);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);});}
+function transaction(stores,operation){return new Promise((resolve,reject)=>{const tx=db.transaction(stores,'readwrite');tx.oncomplete=()=>resolve();tx.onerror=tx.onabort=()=>reject(tx.error||new Error('Хадгалах үйлдэл тасарлаа.'));operation(tx);});}
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+function status(msg,error=false){$('message').textContent=msg;$('message').className='notice '+(error?'error':'good');}
+function currentBank(){return data.banks.find(b=>b.name===data.selected)||data.banks[0];}
+function show(id){
+  for(const n of ['home','intro','format','exam','results'])$(n).hidden=(['intro','format'].includes(n)?id!=='home':n!==id);
+  $('history').hidden=id==='exam';status('');
+  if(id==='home')renderHome();
+  if(id==='results')renderHistory(last.course);
+  window.scrollTo(0,0);
+}
+function renderHome(){
+  const b=currentBank();if(!b)return;data.selected=b.name;
+  $('courses').replaceChildren(...data.banks.map(x=>new Option(x.name,x.name)));$('courses').value=b.name;
+  $('courseChooser').hidden=data.banks.length<2;$('courseName').textContent=b.name;
+  $('startButton').disabled=b.questions.length<COUNT;
+  const groups=new Map();for(const q of b.questions)groups.set(q.lecture,(groups.get(q.lecture)||0)+1);
+  $('meta').replaceChildren(...[...(b.demo?['Жишээ сан']:[]),groups.size+' лекц',b.questions.length+' асуулт'].map(x=>el('span',x)));
+  $('bankCount').textContent=groups.size+' лекц';
+  const list=el('div',undefined,'lectures');for(const [name,total] of groups){const row=el('div',undefined,'lecture'),book=el('span','▤','book');book.setAttribute('aria-hidden','true');row.append(book,el('b',name),el('small',total+' асуулт'));list.append(row);}
+  $('bankInfo').replaceChildren(list);if(b.questions.length<COUNT)$('bankInfo').append(el('p','Шалгалт эхлэхэд '+(COUNT-b.questions.length)+' асуулт дутуу байна.','error'));
+  const scores=data.history.filter(x=>x.course===b.name);$('numAttempts').textContent=scores.length;$('highScore').textContent=scores.length?Math.max(...scores.map(x=>x.correct))+'/40':'—';renderHistory(b.name);
+}
+function mergeCourse(old, incoming){
+  const lectures=new Set(incoming.questions.map(q=>normalize(q.lecture)));
+  const questions=(old?.questions||[]).filter(q=>!lectures.has(normalize(q.lecture))).concat(incoming.questions);
+  const seen=new Set();for(const q of questions){const id=normalize(q.prompt);if(seen.has(id))throw new Error('Асуулт давхардсан: '+q.prompt);seen.add(id);}
+  return {name:old?.name||incoming.name,questions:questions.map((q,i)=>({...q,id:i+1})),demo:false};
+}
+async function importFiles(files){
+  if(!files.length)return;
+  try{
+    const updated=new Map(),seenLectures=new Set(),replaced=new Set();
+    for(const file of files){
+      let bank;try{bank=parseBank(new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer()));}catch(e){throw new Error(file.name+' · '+e.message);}
+      const id=normalize(bank.name), old=data.banks.find(x=>normalize(x.name)===id);
+      const existing=new Set(old?.questions.map(q=>normalize(q.lecture)));
+      for(const l of new Set(bank.questions.map(q=>q.lecture))){
+        const key=id+'\u0001'+normalize(l);if(seenLectures.has(key))throw new Error('Сонгосон файлуудад нэг лекц давхардсан: '+l);
+        seenLectures.add(key);if(existing.has(normalize(l)))replaced.add(bank.name+' / '+l);
+      }
+      updated.set(id,mergeCourse(updated.get(id)||old,bank));
+    }
+    if(replaced.size&&!confirm('Дахин оруулсан дараах лекцүүдийг шинэчлэх үү?\n'+[...replaced].join('\n')))return;
+    const first=[...updated.values()][0];
+    if(db)await transaction(['banks','state'],tx=>{for(const [id,b] of updated)tx.objectStore('banks').put(b,id);tx.objectStore('state').put(first.name,'selected');});
+    for(const [id,b] of updated){const i=data.banks.findIndex(x=>normalize(x.name)===id);if(i<0)data.banks.push(b);else data.banks[i]=b;}
+    data.selected=first.name;show('home');status(files.length+' файл уншлаа. «'+first.name+'» хичээлд '+first.questions.length+' асуулт байна.');
+  }catch(e){status(e.message,true);}
+}
+$('upload').onclick=()=>$('file').click();
+$('file').onchange=async ev=>{const files=Array.from(ev.target.files);ev.target.value='';await importFiles(files);};
+$('courses').onchange=async()=>{data.selected=$('courses').value;renderHome();status('');if(db)try{await transaction(['state'],tx=>tx.objectStore('state').put(data.selected,'selected'));}catch{warn();}};
+$('brand').onclick=e=>{e.preventDefault();if(!data.active)show('home');};
+$('start').onsubmit=async ev=>{
+  ev.preventDefault();const bank=currentBank(),minutes=Number($('minutes').value);
+  if(!bank||bank.questions.length<COUNT||!Number.isInteger(minutes)||minutes<1||minutes>180)return;
+  const now=Date.now(),run={id:crypto.randomUUID?.()||String(now)+Math.random(),course:bank.name,questions:draw(bank),answers:Array(COUNT).fill(null),index:0,start:now,end:now+minutes*60000};
+  $('startButton').disabled=true;
+  data.active=run;
+  if(db)try{await transaction(['state'],tx=>{const os=tx.objectStore('state'),req=os.get('active');req.onsuccess=()=>{if(req.result)data.active=req.result;else os.put(run,'active');};});}catch{warn();}
+  openExam();
+};
+function saveMove(index, key, hasAnswer){
+  const a=data.active;if(!a||!db)return;
+  const when=Date.now();transaction(['state'],tx=>{const store=tx.objectStore('state'),req=store.get('active');req.onsuccess=()=>{const r=req.result;if(r?.id!==a.id||when>=r.end)return;r.index=index;if(hasAnswer)r.answers[index]=key;store.put(r,'active');};}).catch(warn);
+}
+
+function openExam(){clearInterval(handle);show('exam');$('examTitle').textContent=data.active.course;renderQuestion();if(tick())handle=setInterval(tick,250);}
+function tick(){const a=data.active;if(!a||finishing)return false;const remaining=Math.max(0,Math.ceil((a.end-Date.now())/1000));
+  $('timer').textContent=String(Math.floor(remaining/60)).padStart(2,'0')+':'+String(remaining%60).padStart(2,'0');
+  if(Date.now()>=a.end){submit(true);return false;}return true;}
+function move(i){if(!tick())return;data.active.index=i;saveMove(i,null,false);renderQuestion();$('prompt').focus();}
+function renderQuestion(){
+  const a=data.active,i=a.index,q=a.questions[i],marked=a.answers.filter(x=>x!==null).length;
+  $('progress').value=marked;$('progressLabel').textContent='Асуулт '+(i+1)+' / '+COUNT+' · '+marked+' хариулсан';
+  const f=el('fieldset'), title=el('legend',q.prompt);title.id='prompt';title.tabIndex=-1;f.append(title);
+  q.keys.forEach((key,index)=>{const label=el('label',undefined,'choice'), radio=el('input');radio.type='radio';radio.name='answer';radio.checked=a.answers[i]===key;radio.onchange=()=>{if(tick()){a.answers[i]=key;saveMove(i,key,true);$('progress').value=a.answers.filter(x=>x!==null).length;$('progressLabel').textContent='Асуулт '+(i+1)+' / '+COUNT+' · '+$('progress').value+' хариулсан';$('nav').children[i].classList.add('answered');$('clear').disabled=false;}};label.append(radio,el('span',String.fromCharCode(65+index)+') '+q.options[key]));f.append(label);});
+  $('question').replaceChildren(f);$('prev').disabled=i===0;$('next').disabled=i===COUNT-1;$('clear').disabled=a.answers[i]===null;
+  $('nav').replaceChildren(...a.questions.map((_,p)=>{const b=el('button',p+1,a.answers[p]!==null?'answered':'');if(p===i)b.setAttribute('aria-current','step');b.onclick=()=>move(p);return b;}));
+}
+$('prev').onclick=()=>move(data.active.index-1);$('next').onclick=()=>move(data.active.index+1);
+$('clear').onclick=()=>{if(tick()){data.active.answers[data.active.index]=null;saveMove(data.active.index,null,true);renderQuestion();}};
+$('finish').onclick=()=>{if(!tick())return;const n=data.active.answers.filter(x=>x===null).length;$('confirmText').textContent=n?n+' асуулт хариулаагүй байна. Оноог одоогийн хариултаар бодно.':'Бүх асуултад хариулсан байна.';$('confirmFinish').returnValue='cancel';$('confirmFinish').showModal();};
+$('confirmFinish').addEventListener('close',()=>{if($('confirmFinish').returnValue==='finish'&&data.active)submit(Date.now()>=data.active.end);});
+function summarize(a,expired,now){
+  const {rows,counts}=grade(a.questions,a.answers);
+  return {id:a.id,...counts,course:a.course,at:Math.min(now,a.end),time:Math.floor(Math.max(0,Math.min(now,a.end)-a.start)/1000),rows,expired};
+}
+async function submit(expired){
+  const a=data.active;if(!a||finishing)return;finishing=true;clearInterval(handle);
+  if($('confirmFinish').open)$('confirmFinish').close('cancel');
+  const now=Date.now();let report=summarize(a,expired,now);
+  try{
+    if(db)await transaction(['state','history'],tx=>{const os=tx.objectStore('state'),hs=tx.objectStore('history'),req=os.get('active');req.onsuccess=()=>{
+      if(req.result?.id===a.id){report=summarize(req.result,expired,now);hs.put(report,a.id);os.delete('active');}
+      else {const prev=hs.get(a.id);prev.onsuccess=()=>{if(prev.result)report=prev.result;};}
+    };});
+  }catch{warn();}
+  data.history=data.history.filter(x=>x.id!==a.id);data.history.push(report);data.active=null;last=report;finishing=false;openResults();channel?.postMessage({done:a.id});
+}
+if(channel)channel.onmessage=async e=>{if(db&&e.data?.done){data.history=await read('history');if(data.active?.id===e.data.done&&!finishing){clearInterval(handle);data.active=null;last=data.history.find(x=>x.id===e.data.done);if(last){if($('confirmFinish').open)$('confirmFinish').close('cancel');openResults();}}else if(!$('home').hidden)renderHome();}};
+
+function openResults(){
+  show('results');$('resultTitle').textContent=last.course+' · Үр дүн';
+  const cells=[['Оноо',last.correct+'/'+COUNT+' · '+Math.round(last.correct/COUNT*100)+'%',''],['Зөв',last.correct,'good'],['Буруу',last.wrong,'bad'],['Хариулаагүй',last.blank,'']];
+  $('scores').replaceChildren(...cells.map(([label,value,cls])=>{const d=el('div');d.append(el('strong',value,cls),el('span',label));return d;}));
+  const topics=new Map();for(const {q,status} of last.rows)if(status!=='correct'){const k=q.lecture+' / '+q.topic;topics.set(k,(topics.get(k)||0)+1);}
+  $('topics').replaceChildren(el('p',last.expired?'Хугацаа дуусаж, сорил автоматаар хаагдсан.':'Шалгалт дууслаа.','muted'),el('p','Зарцуулсан хугацаа · '+duration(last.time)),el('h3','Давтах сэдвүүд'));
+  if(topics.size){const l=el('ul');for(const [name,n] of [...topics].sort((x,y)=>y[1]-x[1]))l.append(el('li',name+' · '+n+' асуулт'));$('topics').append(l);}else $('topics').append(el('p','Бүх асуултад зөв хариулсан.'));
+  $('filter').value='miss';renderReview();
+}
+function renderReview(){const f=$('filter').value,d=$('review');d.replaceChildren();
+  last.rows.forEach(({q,picked,status},i)=>{if(!(f==='all'||f===status||(f==='miss'&&status!=='correct')))return;
+    const item=el('details',undefined,'review'), statusLabel={correct:'Зөв',wrong:'Буруу',blank:'Хариулаагүй'}[status];
+    item.append(el('summary',(i+1)+'. '+q.prompt+' · '+statusLabel,status==='correct'?'good':status==='wrong'?'bad':''),
+      el('p',q.lecture+' / '+q.topic,'muted'),el('p','Чиний хариулт: '+(picked===null?'Хариулаагүй':q.options[picked])),el('p','Зөв хариулт: '+q.options[q.answer],'good'),el('p','Тайлбар: '+q.explanation));d.append(item);
+  });if(!d.children.length)d.append(el('p','Энэ ангилалд асуулт байхгүй.'));
+}
+$('filter').onchange=renderReview;$('again').onclick=()=>show('home');
+function duration(s){return Math.floor(s/60)+' мин '+s%60+' сек';}
+function renderHistory(course){
+  const d=$('attempts');d.replaceChildren();
+  const attempts=data.history.filter(a=>a.course===course);
+  if(!attempts.length){d.append(el('p','Эхний шалгалтаа өгсний дараа оноо, хугацаа болон хариултууд энд хадгалагдана.','empty'));return;}
+  const best=[...attempts].sort((a,b)=>b.correct-a.correct||a.time-b.time||a.at-b.at),ranks=new Map(best.map((a,i)=>[a.id,i+1]));
+  const sorted=$('sort').value==='best'?best:[...attempts].sort((a,b)=>b.at-a.at);
+  for(const a of sorted){
+    const row=el('div',undefined,'attempt'),info=el('div'),btn=el('button','Хариулт харах');info.append(el('b','#'+ranks.get(a.id)+' · '+a.correct+'/40'),el('br'),el('span',new Date(a.at).toLocaleString('mn-MN')+' · '+duration(a.time)));btn.onclick=()=>{last=a;openResults();};row.append(info,btn);d.append(row);
+  }
+}
+$('sort').onchange=()=>renderHistory($('results').hidden?data.selected:last.course);
+const demoText="# Хичээл: Өгөгдлийн бүтэц\n\n## Лекц 1 · Массив ба жагсаалт\n\n### Сэдэв: Массив\n\n1. 0-ээс дугаарласан массивын гурав дахь элементийн индекс хэд вэ?\nA) 2\nB) 1\nC) 3\nD) 4\nЗөв: A\nТайлбар: Эхний гурван индекс 0, 1, 2 байна.\n\n2. Тогтмол хэмжээтэй элементүүдтэй массиваас өгөгдсөн индексээр уншихад ямар хугацаа шаардагдах вэ?\nA) O(n)\nB) O(n²)\nC) O(log n)\nD) O(1)\nЗөв: D\nТайлбар: Элементийн хаягийг эхлэл хаяг, индекс болон элементийн хэмжээгээр шууд олно.\n\n3. [4, 7, 9] массивын 1-р индекст 5 оноовол ямар массив үүсэх вэ? Индекс 0-ээс эхэлнэ.\nA) [5, 7, 9]\nB) [4, 7, 5]\nC) [4, 5, 9]\nD) [4, 5, 7, 9]\nЗөв: C\nТайлбар: 1-р индекст байсан 7-г 5-аар солино.\n\n4. Эрэмбийг хадгалан массивын эхэнд утга нэмэхэд сул зай төгсгөлд байвал юу хийх вэ?\nA) Зөвхөн сүүлийн утгыг устгана\nB) Хуучин элементүүдийг нэг байр баруун тийш шилжүүлнэ\nC) Массивыг эрэмбэлнэ\nD) Бүх индексийг сөрөг болгоно\nЗөв: B\nТайлбар: Эхний байрлалд зай гаргахын тулд одоогийн элементүүдийг шилжүүлнэ.\n\n### Сэдэв: Холбоост жагсаалт\n\n5. Дан холбоост жагсаалтын зангилаа өгөгдлөөсөө гадна юуг хадгалдаг вэ?\nA) Өмнөх бүх утга\nB) Дараагийн зангилааны холбоос\nC) Жагсаалтын нийт урт\nD) Сүүлийн индекс\nЗөв: B\nТайлбар: Дараагийн холбоосоор нэг зангилаанаас нөгөөд шилжинэ.\n\n6. Цагираг биш дан холбоост жагсаалтын сүүлийн зангилааны next ямар утгатай вэ?\nA) null\nB) head\nC) 1\nD) Өмнөх зангилаа\nЗөв: A\nТайлбар: Сүүлийн зангилааны дараа залгах зангилаа байхгүй.\n\n7. Дан холбоост жагсаалтын эхэнд шинэ зангилаа нэмэхдээ эхлээд түүний next-ийг хаашаа заалгах вэ?\nA) Өөр лүү нь\nB) Сүүлийн зангилаа руу\nC) Заавал null руу\nD) Одоогийн head рүү\nЗөв: D\nТайлбар: Шинэ зангилааг хуучин эхлэлтэй холбоод дараа нь head-ийг шинэчилнэ.\n\n8. Хоёр чиглэлтэй холбоост жагсаалтаар арагш явахад аль холбоосыг ашиглах вэ?\nA) next\nB) root\nC) prev\nD) size\nЗөв: C\nТайлбар: prev нь өмнөх зангилааг заана.\n\n## Лекц 2 · Стек\n\n### Сэдэв: LIFO ба үндсэн үйлдэл\n\n9. Хоосон стек рүү A, B, C дарааллаар нэмээд нэг удаа pop хийвэл юу гарах вэ?\nA) A\nB) B\nC) C\nD) Гурвуулаа\nЗөв: C\nТайлбар: Стекээс хамгийн сүүлд нэмсэн утга түрүүлж гарна.\n\n10. Стект утга нэмэх үйлдлийг юу гэдэг вэ?\nA) pop\nB) push\nC) poll\nD) dequeue\nЗөв: B\nТайлбар: push нь шинэ утгыг стекийн оройд нэмдэг.\n\n11. Стек хоосон үед pop хийхийг ямар нөхцөл гэдэг вэ?\nA) Underflow\nB) Overflow\nC) Collision\nD) Rotation\nЗөв: A\nТайлбар: Авах элемент байхгүй үед underflow үүснэ.\n\n12. peek үйлдэл стекийн төлөвийг хэрхэн өөрчилдөг вэ?\nA) Оройг устгана\nB) Эхний элементийг солино\nC) Дарааллыг эргүүлнэ\nD) Төлөвийг хэвээр үлдээнэ\nЗөв: D\nТайлбар: peek нь оройн утгыг зөвхөн уншдаг.\n\n### Сэдэв: Стекийн хэрэглээ\n\n13. push(2), push(5), pop(), push(7) үйлдлүүдийн дараах оройн утга аль вэ?\nA) 2\nB) 5\nC) 0\nD) 7\nЗөв: D\nТайлбар: 5 гарсны дараа 7-г хамгийн сүүлд нэмсэн.\n\n14. Зөвхөн дугуй хаалттай илэрхийллийг стекээр шалгах үед хаалтын тэмдэг ) таарахад юу хийх вэ?\nA) Шинэ нээсэн хаалт нэмнэ\nB) Стекийг эрэмбэлнэ\nC) Тохирох нээсэн хаалтыг стекээс авна\nD) Бүх утгыг хуулна\nЗөв: C\nТайлбар: Хос хаалт бүрт нэг нээсэн хаалт хасагдах ёстой.\n\n15. Рекурсив функцийн дуусаагүй дуудлагуудыг хаана хөтөлдөг вэ?\nA) Хэш хүснэгт\nB) Дуудлагын стек\nC) Графын ирмэг\nD) Эрэмбэлсэн олонлог\nЗөв: B\nТайлбар: Дуудлага бүрийн төлөв хадгалагдаж, хамгийн сүүлийн дуудлага эхэлж буцна.\n\n16. Postfix илэрхийлэл 5 2 - хэдтэй тэнцэх вэ?\nA) 3\nB) -3\nC) 7\nD) 10\nЗөв: A\nТайлбар: Хоёр операндыг уншаад эхний 5-аас хоёр дахь 2-ыг хасна.\n\n## Лекц 3 · Дараалал\n\n### Сэдэв: FIFO ба үндсэн үйлдэл\n\n17. Энгийн дараалалд Ану, Болд, Нараа гэсэн дарааллаар орвол хэн түрүүлж гарах вэ?\nA) Ану\nB) Болд\nC) Нараа\nD) Санамсаргүй нэг нь\nЗөв: A\nТайлбар: FIFO зарчмаар хамгийн эхэнд орсон нь түрүүлж гарна.\n\n18. Дарааллын ард элемент нэмэх үйлдлийн нэр аль вэ?\nA) dequeue\nB) pop\nC) sort\nD) enqueue\nЗөв: D\nТайлбар: enqueue нь шинэ элементийг ард байрлуулна.\n\n19. [2, 4, 6] дарааллын урд үзүүр нь 2 бол нэг удаа dequeue хийсний дараа урд нь юу байх вэ?\nA) 2\nB) 6\nC) 4\nD) 0\nЗөв: C\nТайлбар: Урд байсан 2 гарахад дараагийн 4 урд талд ирнэ.\n\n20. Хоосон дараалалд гурван удаа enqueue, нэг удаа dequeue хийвэл хэдэн элемент үлдэх вэ?\nA) 1\nB) 2\nC) 3\nD) 4\nЗөв: B\nТайлбар: Гурван элемент нэмэгдээд нэг нь гарсан.\n\n### Сэдэв: Дарааллын хувилбар\n\n21. Хоёр үзүүрээсээ нэмэх, хасах боломжтой бүтцийг юу гэдэг вэ?\nA) Энгийн стек\nB) Deque\nC) Массивын индекс\nD) Модны навч\nЗөв: B\nТайлбар: Deque нь double-ended queue буюу хоёр үзүүрт дараалал юм.\n\n22. Цагираг буферт n багтаамжтай үед i индексийн дараагийн байрлалыг яаж олох вэ?\nA) (i + 1) % n\nB) i * n\nC) n - i - 1\nD) i / n\nЗөв: A\nТайлбар: Үлдэгдэл авахад сүүлийн индексийн дараа 0 рүү буцна.\n\n23. Хамгийн бага түлхүүрийг түрүүлж гаргадаг priority queue-д 8, 3, 5 байвал аль нь эхэлж гарах вэ?\nA) 8\nB) 5\nC) Сүүлд нэмэгдсэн нь\nD) 3\nЗөв: D\nТайлбар: Энэ дарааллын давуу эрхийг хамгийн бага түлхүүр тодорхойлно.\n\n24. Нэг хэвлэгч хүсэлтүүдийг ирсэн дарааллаар ажиллуулахад аль бүтэц тохиромжтой вэ?\nA) LIFO стек\nB) Эрэмбэлээгүй олонлог\nC) FIFO дараалал\nD) Хоёртын хайлтын мод\nЗөв: C\nТайлбар: Эхэлж ирсэн хэвлэх хүсэлт түрүүлж боловсруулагдана.\n\n## Лекц 4 · Хоёртын мод\n\n### Сэдэв: Зангилаа ба бүтэц\n\n25. Хоёртын модны нэг зангилаа хамгийн ихдээ хэдэн хүүхэдтэй вэ?\nA) 1\nB) 3\nC) 2\nD) 4\nЗөв: C\nТайлбар: Хоёртын модны зангилаа зүүн, баруун гэсэн хоёр хүртэлх хүүхэдтэй.\n\n26. Модны навч гэж ямар зангилааг нэрлэх вэ?\nA) Эцэггүй зангилаа\nB) Хүүхэдгүй зангилаа\nC) Хоёр хүүхэдтэй зангилаа\nD) Зөвхөн зүүн хүүхэдтэй зангилаа\nЗөв: B\nТайлбар: Навчнаас цааш хүүхэд рүү шилжих холбоос байхгүй.\n\n27. Нэг үндэстэй модонд ямар зангилаа эцэггүй байдаг вэ?\nA) Үндэс\nB) Навч бүр\nC) Зүүн хүүхэд\nD) Дотоод зангилаа бүр\nЗөв: A\nТайлбар: Үндэс нь модны хамгийн дээд зангилаа.\n\n28. 7 зангилаатай холбогдсон, циклгүй мод хэдэн ирмэгтэй вэ?\nA) 7\nB) 8\nC) 14\nD) 6\nЗөв: D\nТайлбар: Модонд үндсээс бусад зангилаа бүрд нэг эцэгтэй холбох ирмэг байна.\n\n### Сэдэв: Модны тойролт\n\n29. Preorder тойролтоор хамгийн эхэнд юуг унших вэ?\nA) Зүүн захын навч\nB) Баруун захын навч\nC) Хоёр хүүхэд хоёуланг\nD) Үндэс\nЗөв: D\nТайлбар: Preorder нь үндэс, зүүн, баруун дарааллаар явна.\n\n30. Үндэс нь 8, зүүн хүүхэд нь 3, баруун хүүхэд нь 10 бол inorder дараалал аль вэ?\nA) 8, 3, 10\nB) 10, 8, 3\nC) 3, 8, 10\nD) 3, 10, 8\nЗөв: C\nТайлбар: Inorder нь зүүн дэд мод, үндэс, баруун дэд модоор явна.\n\n31. Postorder тойролтоор үндсийг хэзээ унших вэ?\nA) Хоёр дэд модны өмнө\nB) Хоёр дэд модны дараа\nC) Зүүн дэд модноос өмнө\nD) Зөвхөн мод хоосон үед\nЗөв: B\nТайлбар: Postorder тойролт зүүн, баруун, үндэс гэсэн дараалалтай.\n\n32. Илэрхийллийн модонд үржих үйлдлийн зангилааны хүүхдүүд 4 ба 3 бол уг зангилаа хэдэн утгатай вэ?\nA) 12\nB) 7\nC) 1\nD) 43\nЗөв: A\nТайлбар: Үйлдлийн зангилаа зүүн, баруун операндаа үржүүлж 12 гаргана.\n\n## Лекц 5 · Хайлт ба эрэмбэлэлт\n\n### Сэдэв: Хайлт\n\n33. Хоёртын хайлт хийхийн өмнө массив ямар байх ёстой вэ?\nA) Түлхүүрээрээ эрэмбэлэгдсэн\nB) Сондгой урттай\nC) Зөвхөн эерэг утгатай\nD) Яг хоёр элементтэй\nЗөв: A\nТайлбар: Голын утгатай харьцуулан нэг талыг хасахын тулд эрэмбэ шаардлагатай.\n\n34. Өсөхөөр эрэмбэлсэн массиваас 7-г хайхад голын утга 10 байвал аль талд үргэлжлүүлэх вэ?\nA) Баруун хагаст\nB) Хоёр талд заавал\nC) Бүх элементийг сольсны дараа\nD) Зүүн хагаст\nЗөв: D\nТайлбар: 7 нь 10-аас бага учраас байвал зүүн талд байна.\n\n35. Шугаман хайлтаар байхгүй утгыг n элементтэй массиваас эрэхэд хэдэн элементийг шалгах вэ?\nA) 1\nB) 0\nC) n\nD) Заавал n/2\nЗөв: C\nТайлбар: Бүх элементийг үзэж байж утга байхгүйг тогтооно.\n\n36. Хоёртын хайлтын хамгийн муу үеийн хугацааны төвөгшил аль вэ?\nA) O(n²)\nB) O(log n)\nC) O(n!)\nD) O(1)\nЗөв: B\nТайлбар: Алхам бүр үлдсэн хайх мужийг ойролцоогоор хоёр дахин багасгана.\n\n### Сэдэв: Эрэмбэлэлт\n\n37. Bubble sort нэг харьцуулалтаар ямар элементүүдийг авч үздэг вэ?\nA) Зөвхөн эхний ба сүүлийн элемент\nB) Хөрш хоёр элемент\nC) Дурын гурвал\nD) Бүх элементийг зэрэг\nЗөв: B\nТайлбар: Эрэмбэ зөрсөн хөрш хосын байрыг сольдог.\n\n38. Өсөхөөр хийх selection sort эхний алхамд ямар элементийг эхэнд тавих вэ?\nA) Хамгийн бага\nB) Хамгийн их\nC) Голын\nD) Хамгийн сүүлд нэмсэн\nЗөв: A\nТайлбар: Үлдсэн хэсгээс хамгийн бага утгыг сонгож дараагийн зөв байрлалд тавина.\n\n39. Merge sort хоёр эрэмбэлэгдсэн хэсгийг ямар үйлдлээр нэгтгэдэг вэ?\nA) Бүх утгыг нэмэх\nB) Санамсаргүй хольж бичих\nC) Зөвхөн сүүлийн утгыг авах\nD) Урд талын утгуудыг харьцуулан нийлүүлэх\nЗөв: D\nТайлбар: Хэсэг бүрийн дараагийн утгаас багыг сонгоход нийлбэр дараалал эрэмбэтэй үлдэнэ.\n\n40. Тогтвортой эрэмбэлэлт ижил түлхүүртэй бичлэгүүдийн юуг хадгалдаг вэ?\nA) Бүх элементийн индексийг\nB) Зөвхөн хамгийн их утгыг\nC) Анхны харьцангуй дарааллыг\nD) Массивын багтаамжийг\nЗөв: C\nТайлбар: Ижил түлхүүртэй хоёр бичлэг хоорондоо урьдын дарааллаараа үлдэнэ.\n\n## Лекц 6 · Граф\n\n### Сэдэв: Графын дүрслэл\n\n41. Хот хоорондын замыг графаар дүрслэхэд хотыг юугаар тэмдэглэх вэ?\nA) Ирмэг\nB) Ирмэгийн жин\nC) Орой\nD) Матрицын хэмжээ\nЗөв: C\nТайлбар: Хот бүр нэг орой, хоёр хотыг холбох зам нэг ирмэг болно.\n\n42. Чиглэлтэй ирмэг A-аас B рүү байвал юу баттай мэдэгдэх вэ?\nA) B-ээс A руу заавал явж болно\nB) A-аас B рүү энэ ирмэгээр явж болно\nC) A ба B нэг орой\nD) Ирмэг заавал сөрөг жинтэй\nЗөв: B\nТайлбар: Чиглэл нь энэ холбоосоор явах зөвшөөрөгдсөн талыг заана.\n\n43. v оройтой графын зэргэлдээ байдлын матриц хэдэн нүдтэй вэ?\nA) v²\nB) v\nC) 2v\nD) v - 1\nЗөв: A\nТайлбар: Оройн боломжит эрэмбэлэгдсэн хос бүрт нэг нүд ногдоно.\n\n44. Замын уртыг графын аль шинжээр илэрхийлэх вэ?\nA) Оройн нэрний урт\nB) Зангилааны өнгө\nC) Матрицын баганын дугаар\nD) Ирмэгийн жин\nЗөв: D\nТайлбар: Ирмэг дээрх тоон жин нь замын урт зэрэг өртгийг илэрхийлдэг.\n\n### Сэдэв: Графын хайлт\n\n45. BFS оройнуудыг давхаргаараа судлахдаа ямар бүтэц ашигладаг вэ?\nA) Стек\nB) Эрэмбэлсэн массив\nC) Зөвхөн нэг хувьсагч\nD) Дараалал\nЗөв: D\nТайлбар: Түрүүлж илрүүлсэн оройг түрүүлж боловсруулахад FIFO дараалал тохирно.\n\n46. DFS-ийг рекурс ашиглахгүй хэрэгжүүлэхэд ямар бүтэц тохирох вэ?\nA) FIFO дараалал\nB) Зөвхөн тогтмол\nC) Стек\nD) Хэш функц дангаараа\nЗөв: C\nТайлбар: Сүүлд олсон оройг түрүүлж үргэлжлүүлэхийн тулд стек хэрэглэнэ.\n\n47. Бүх ирмэгийн өртөг 1 бол эхлэлээс хамгийн цөөн ирмэгтэй замыг олох энгийн арга аль вэ?\nA) Зөвхөн preorder\nB) BFS\nC) Bubble sort\nD) Массив урвуулах\nЗөв: B\nТайлбар: BFS нь эхлэлээс ижил зайтай оройнуудыг дарааллаар нээдэг.\n\n48. Dijkstra алгоритмыг ердийн хэлбэрээр хэрэглэхэд ирмэгийн жин ямар байх ёстой вэ?\nA) Сөрөг биш\nB) Заавал сөрөг\nC) Заавал ялгаатай\nD) Зөвхөн 1\nЗөв: A\nТайлбар: Сөрөг ирмэг нь аль хэдийн эцэслэсэн зайг багасгах боломжтой тул үндсэн нөхцөл зөрчигдөнө.\n";
+$('example').textContent=demoText.split('\n').slice(0,13).join('\n').trim();
+$('sample').onclick=()=>{const url=URL.createObjectURL(new Blob([demoText],{type:'text/markdown;charset=utf-8'})),a=el('a');a.href=url;a.download='test-zagvar.md';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);};
+async function init(){
+  try{db=await openDB();[data.banks,data.history,data.selected,data.active]=await Promise.all([read('banks'),read('history'),read('state','selected'),read('state','active')]);}catch{db=null;warn();}
+  if(!data.banks.length){const demo={...parseBank(demoText),demo:true};data.banks=[demo];data.selected=demo.name;if(db)try{await transaction(['banks'],tx=>tx.objectStore('banks').put(demo,normalize(demo.name)));}catch{warn();}}
+  if(data.active)openExam();else show('home');
+}
+init();
+</script></body></html>
